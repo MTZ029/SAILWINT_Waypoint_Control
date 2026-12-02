@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Local data and recordings
+data/
+*.db
+*.db-wal
+*.db-shm
+
+# Credentials
+.env
+.env.*
+!.env.example
+
+# IDE settings
+.vscode/
+.idea/
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.bak
+*.tmp
+
+mission_analysis_download.txt
